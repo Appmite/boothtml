@@ -36,3 +36,7 @@ Em cada etapa, preservar ramos válidos, diagnosticar falhas e tentar alternativ
 - Avaliar Vite, divisão de código, Suspense, TanStack Query e React Router v7 somente como integrações opcionais. Para cada alvo registrar ponto de entrada, ciclo, evento, dono e liberação. Ausência de evidência deixa o alvo sem homologação.
 - Fonte TypeScript, saída mínima minificada. Em cada release fixar alvo ECMAScript correspondente a cerca de dois anos antes da release, versão real do compilador e compatibilidade, evitando alias móvel sem prova. Aplicar G6 ao custo até a entrega.
 - ORQEN é denominação em avaliação. Antes de mudar, inventariar nome de pacote, scripts, URLs, eventos, configuração, globais e consumidores. Exigir coexistência versionada, comparação e retorno. Nenhuma renomeação aprovada por este texto.
+
+## B6. Sinais de prontidão
+
+Distinguir o término de uma transferência, a disponibilidade de uma capacidade e a entrega aceita pelo consumidor. As políticas de liberação devem ser testadas separadamente. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](TRANSFERENCIA.md).
