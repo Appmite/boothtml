@@ -17,3 +17,5 @@ Jean Carlo EM
 ## Licença
 
 [Mozilla Public License 2.0](LICENSE)
+
+A [revisão de prontidão e configuração](DIAGNOSTICO.md) registra nove ensaios, caminhos de worker, procedência das licenças e condições de recuperação.
