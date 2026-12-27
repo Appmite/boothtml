@@ -40,3 +40,7 @@ Em cada etapa, preservar ramos válidos, diagnosticar falhas e tentar alternativ
 ## B6. Sinais de prontidão
 
 Distinguir o término de uma transferência, a disponibilidade de uma capacidade e a entrega aceita pelo consumidor. As políticas de liberação devem ser testadas separadamente. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](TRANSFERENCIA.md).
+
+### B6.1 Integridade da indicação de progresso
+
+No [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), a superfície consumidora decide a representação da espera. O coordenador responde pela contagem de unidades lógicas confirmadas. Nenhum recurso pode ser contado novamente apenas por avançar na fila ou tentar outra origem. Distinguir ausência de trabalho, descoberta de denominador, transferência, validação de status e conteúdo, transformação e confirmação pelo consumidor. Uma resposta de etapa é estável depois de entregue. Trabalho tardio só pode produzir nova indicação identificada e autorizada. O [diagnóstico](DIAGNOSTICO.md) traz exemplos de recusa.
