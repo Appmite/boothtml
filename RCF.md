@@ -54,3 +54,15 @@ A configuração consumida pelo coordenador tem de identificar as dependências 
 Aplicar o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md). A entrada mínima não descobre, baixa ou espera tema de terceiro. Somente os dois padrões integram o produto. Cada tema adicional permanece em arquivo externo próprio com os dois modos. O consumidor pode vinculá-lo diretamente, inclusive sem este coordenador. Não inferir caminho pela identidade, registrar catálogo ou persistir escolha em nome do usuário.
 
 Caso o consumidor declare a folha como recurso da sua etapa, distinguir base legível, solicitação, disponibilidade e aplicação efetiva. Uma resposta de rede não comprova que o escopo foi aplicado. Respeitar sua política de falha, manter base utilizável e não anunciar êxito da extensão se o arquivo falhar. Testar chegada tardia, troca de escolha em voo, retirada, repetição e cache. A conclusão antiga não restaura escolha abandonada. A troca local de modo não cria novo pedido, monta controles ou reinicia progresso.
+
+### B6.4 Falha, ordem de escolha e aceite do destinatário
+
+Aplicar a [sequência de engenharia](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md) ao contrato de inicialização. Para cada recurso escolhido pelo consumidor registrar a geração da escolha, o proprietário, a condição de prontidão, o prazo e o resultado terminal. No vínculo direto sem coordenador não há sinal de sucesso inferido. A inspeção de conformidade visual permanece no consumidor.
+
+| Estímulo | Progressiva | Integral |
+|---|---|---|
+| Base pronta e complemento adiado | Entregar os essenciais após confirmação. Informar que a extensão segue pendente. | Aguardar os selecionados sem declarar a aplicação pronta. |
+| Falha do complemento selecionado | Conservar a base utilizável, informar falha e permitir retirada ou nova tentativa. Não desfazer entrega válida dos essenciais. | Não contar falha como êxito. Aguardar decisão do consumidor para repetir, abortar ou iniciar nova seleção explícita sem o complemento. Manter conteúdo de recuperação legível. |
+| Escolha B substitui A e A chega por último | Invalidar a tentativa de A e manter B. | A entrega depende apenas do conjunto vigente e requer confirmação atual. |
+
+Uma política que declara o complemento essencial à etapa do consumidor deve bloquear essa etapa em ambas as estratégias. Essa escolha não torna o arquivo externo obrigatório para o produto. Não somar tentativas ao total lógico nem reiniciar o progresso pela troca entre modos da mesma folha. Registrar na prova a diferença entre resposta recebida, folha aplicável, contexto efetivo e aceite único do destinatário.
