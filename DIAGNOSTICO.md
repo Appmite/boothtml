@@ -41,3 +41,20 @@ Para o progresso contar unidades lógicas aceitas na etapa, não o número de te
 ## Procedência e migração
 
 O histórico registra ISC em package.json na revisão bdaddc1 e o acréscimo de LICENSE com MPL 2.0 em e166bff. A cronologia não resolve por si só o alcance dos direitos. Preservar ambos e resolver a identificação com o titular antes da distribuição. O [estudo do canal](https://github.com/Appmite/cdn/blob/dev/CUSTO.md) separa os caminhos locais dos bytes de entrega. A revisão não instalou automações de governança, não mudou o conteúdo dos recursos e não aprovou renomeação, fallback ou release.
+
+### Triagem dos arquivos de demonstração
+
+O [inventário por caminho, objeto Git, tamanho e grupo](ACERVO-131e97d.tsv) cobre a árvore demo da revisão 131e97d, sem incluir o diretório de trabalho alterado. Para conferir, comparar as quatro colunas com a saída de git ls-tree -rzl 131e97d -- demo. A última coluna usa o diretório de assets ou frags. Os tamanhos são de blobs descomprimidos, não de transferência.
+
+| Grupo | Caminhos | Bytes | Decisão de fronteira |
+|---|---:|---:|---|
+| img | 623 | 117.011.966 | Inclui arquivos de autoria e vídeo. Manter identidade e material de terceiros com a demonstração até identificar proveniência e uso. |
+| scss | 29 | 112.621 | Campos, votação e editor misturam seletores e convenções da aplicação. Não promovê-los a controles públicos. |
+| css | 10 | 190.000 | Saídas e mapas vinculados às fontes dessa demonstração. |
+| js | 9 | 405.657 | Scripts de aplicação e dependências externas, sem autonomia demonstrada. |
+| boot | 1 | 351 | Entrada histórica do exemplo de orquestração. |
+| frags | 2 | 6.712 | O exemplo usa processamento no servidor. Não serve como exemplo estático independente. |
+
+Há 672 objetos distintos para 674 caminhos e 117.727.307 bytes. Os pares flags/ikn.svg e flags/iml.svg, logo1024.png e logo2.png repetem 18.046 bytes. Já cover.psd e tutorial.psd concentram 58.433.629 bytes. Remover aliases não resolve o custo de empacotar originais. O uso em rede exige medição à parte.
+
+Os caminhos de index.html com demos/assets/boot, dist/latest/boot.js e dist/stringTransform/stringTransform.js não coincidem com demo/assets/boot, dist/boot.js e dist/stringTransform.js observados. Mover o conjunto agora perpetuaria referências sem destino. Antes de transferir qualquer item, apontar consumidor e origem, verificar permissão de distribuição e resolver o grafo por URL no canal de destino. Reservar docs_site para exemplos reproduzíveis, site para identidade institucional e cdn para saídas aprovadas. Conservar as fontes de teste no produtor enquanto forem necessárias.

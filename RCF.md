@@ -44,3 +44,7 @@ Distinguir o término de uma transferência, a disponibilidade de uma capacidade
 ### B6.1 Integridade da indicação de progresso
 
 No [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), a superfície consumidora decide a representação da espera. O coordenador responde pela contagem de unidades lógicas confirmadas. Nenhum recurso pode ser contado novamente apenas por avançar na fila ou tentar outra origem. Distinguir ausência de trabalho, descoberta de denominador, transferência, validação de status e conteúdo, transformação e confirmação pelo consumidor. Uma resposta de etapa é estável depois de entregue. Trabalho tardio só pode produzir nova indicação identificada e autorizada. O [diagnóstico](DIAGNOSTICO.md) traz exemplos de recusa.
+
+### B6.2 Separação da demonstração
+
+A configuração consumida pelo coordenador tem de identificar as dependências da etapa. Somente o consumidor decide se uma falha de recurso opcional ainda permite entregar a experiência. A existência de arquivos em demo não os torna parte do carregamento inicial, da coleção de controles ou da distribuição. Conferir o [inventário histórico](DIAGNOSTICO.md) antes de migrar URLs. Ao diagnosticar origem ou etapa inválida, aplicar C1 global sem registrar conteúdo do manifesto ou parâmetros privados.
