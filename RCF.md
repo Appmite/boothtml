@@ -48,3 +48,9 @@ No [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTI
 ### B6.2 Separação da demonstração
 
 A configuração consumida pelo coordenador tem de identificar as dependências da etapa. Somente o consumidor decide se uma falha de recurso opcional ainda permite entregar a experiência. A existência de arquivos em demo não os torna parte do carregamento inicial, da coleção de controles ou da distribuição. Conferir o [inventário histórico](DIAGNOSTICO.md) antes de migrar URLs. Ao diagnosticar origem ou etapa inválida, aplicar C1 global sem registrar conteúdo do manifesto ou parâmetros privados.
+
+### B6.3 Prontidão e folha escolhida pelo consumidor
+
+Aplicar o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md). A entrada mínima não descobre, baixa ou espera tema de terceiro. Somente os dois padrões integram o produto. Cada tema adicional permanece em arquivo externo próprio com os dois modos. O consumidor pode vinculá-lo diretamente, inclusive sem este coordenador. Não inferir caminho pela identidade, registrar catálogo ou persistir escolha em nome do usuário.
+
+Caso o consumidor declare a folha como recurso da sua etapa, distinguir base legível, solicitação, disponibilidade e aplicação efetiva. Uma resposta de rede não comprova que o escopo foi aplicado. Respeitar sua política de falha, manter base utilizável e não anunciar êxito da extensão se o arquivo falhar. Testar chegada tardia, troca de escolha em voo, retirada, repetição e cache. A conclusão antiga não restaura escolha abandonada. A troca local de modo não cria novo pedido, monta controles ou reinicia progresso.
